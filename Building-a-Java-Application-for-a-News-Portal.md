@@ -19,18 +19,13 @@ Community support – A vast community ensures you’ll always find solutions to
 Before coding, it’s important to define the functionality your application should provide. Typical features include:
 
 User registration and login
-
 News article creation and publishing
-
 Categories and tags for better organization
-
 Commenting system
-
 Admin panel for content management
-
 Database integration for storing news and user data
 
-Project Structure
+A flexible category system allows editors to organize content not only by general topics such as technology, business, and entertainment, but also by individual companies and brands. For example, a dedicated section about **[Joy Casino](https://joy.ledup.ru)** could contain relevant announcements, industry updates, reviews, or other related publications while using the same content-management workflow as the rest of the news portal.
 
 For simplicity, let’s imagine we are building the following minimal application:
 
